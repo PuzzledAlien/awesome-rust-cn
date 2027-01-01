@@ -1223,6 +1223,7 @@ See also [Are we game yet?](http://arewegameyet.com)
   * [ptal/oak](https://github.com/ptal/oak) — A typed PEG parser generator (compiler plugin)
   * [rustless/queryst](https://github.com/rustless/queryst) — A query string parsing library for Rust inspired by https://github.com/ljharb/qs [![Build Status](https://api.travis-ci.org/rustless/queryst.svg?branch=master)](https://travis-ci.org/rustless/queryst)
   * [freestrings/jsonpath](https://github.com/freestrings/jsonpath) - [JsonPath](https://goessner.net/articles/JsonPath/) engine written in Rust. Webassembly and Javascript support too [![Build Status](https://api.travis-ci.org/freestrings/jsonpath.svg?branch=master)](https://travis-ci.org/freestrings/jsonpath)
+  * [shiftline-tw/docrush](https://github.com/shiftline-tw/docrush) — 台灣統一發票 QR Code 解析器，支援銀行核對、會計分錄匯出 [![crates.io](https://img.shields.io/crates/v/docrush.svg)](https://crates.io/crates/docrush)
 
 ### Packaging formats
 
